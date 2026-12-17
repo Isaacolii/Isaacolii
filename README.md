@@ -17,8 +17,21 @@ Na universidade, aplico Python em inteligência artificial, ciência de dados e 
 | Área | Ferramentas |
 |---|---|
 | Front-end | Next.js · React · TypeScript · JavaScript · Tailwind CSS |
-| Back-end e dados | Python · NumPy · pandas · SQLite · Apache Kafka |
+| Back-end e dados | Python · Prisma · PostgreSQL · Supabase · NumPy · pandas · SQLite · Apache Kafka |
 | Infraestrutura | Git · GitHub · Vercel |
+
+---
+
+### Projeto em destaque
+
+**[Café, Afetos e Sabores](https://cafeafeto.com.br)** · [cafeafeto.com.br](https://cafeafeto.com.br)
+
+Loja virtual de cafés especiais com clube de assinatura, desenvolvida do zero para o cliente e em produção com domínio próprio.
+
+- Catálogo, carrinho e checkout com integração de pagamento, cálculo de frete e rastreio de pedidos.
+- Clube de assinatura com conta de cliente, cupons, presentes e vendas para empresas (B2B).
+- Painel administrativo completo: pedidos, estoque, expedição, assinantes, cupons, usuários e auditoria.
+- Next.js, TypeScript, Prisma e PostgreSQL (Supabase), publicado na Vercel.
 
 ---
 
@@ -26,6 +39,7 @@ Na universidade, aplico Python em inteligência artificial, ciência de dados e 
 
 | Cliente | Segmento | Site |
 |---|---|---|
+| Café, Afetos e Sabores | Cafés especiais e assinatura | [cafeafeto.com.br](https://cafeafeto.com.br) |
 | VP Móveis | Móveis planejados | [vp-moveis.vercel.app](https://vp-moveis.vercel.app) |
 | Makajo Mobiliário | Mobiliário de alto padrão | [makajo-mobiliario.vercel.app](https://makajo-mobiliario.vercel.app) |
 | Maia & Machado | Advocacia trabalhista | [maia-machado.vercel.app](https://maia-machado.vercel.app) |
