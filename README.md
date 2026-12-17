@@ -14,7 +14,7 @@ Busco projetos e equipes em que eu possa unir produto, código bem feito e resul
 
 | Área | Tecnologias |
 |---|---|
-| Linguagens | TypeScript · JavaScript · Python · SQL · PHP · HTML · CSS |
+| Linguagens | TypeScript · JavaScript · Python · C# · SQL · PHP · HTML · CSS |
 | Front-end | React · Next.js · Tailwind CSS · HTML5 Canvas |
 | Back-end e dados | Node.js · Prisma · PostgreSQL · Supabase · SQLite · Apache Kafka |
 | IA e ciência de dados | NumPy · pandas · Jupyter · regressão · K-means · redes neurais |
