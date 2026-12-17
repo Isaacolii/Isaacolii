@@ -1,12 +1,28 @@
-## Olá, eu sou o Isaac 👋
+# Isaac Oliveira
 
-Estudante de **Sistemas de Informação** na **Unifap** e desenvolvedor web. Faço sites para empresas com Next.js e TypeScript. Na faculdade, trabalho com inteligência artificial, dados e sistemas distribuídos em Python.
+**Desenvolvedor web · Estudante de Sistemas de Informação na Universidade Federal do Amapá (Unifap)**
 
-**Tecnologias:** Python · NumPy · pandas · JavaScript · TypeScript · Next.js · React · Tailwind CSS · Apache Kafka · SQLite · Git
+Desenvolvo sites sob medida para empresas, do projeto visual à publicação, com atenção a desempenho, acessibilidade e SEO. Trabalho com Next.js, React e TypeScript, e entrego projetos que os clientes usam no dia a dia para vender e atender.
+
+Na universidade, aplico Python em inteligência artificial, ciência de dados e sistemas distribuídos: de redes neurais e K-means implementados do zero a processamento de eventos em tempo real com Apache Kafka.
+
+### Áreas de atuação
+
+- **Desenvolvimento web:** sites institucionais e de alto padrão, responsivos e otimizados para mecanismos de busca.
+- **Inteligência artificial e dados:** regressão, agrupamento e redes neurais com NumPy e pandas, com análise dos resultados.
+- **Sistemas distribuídos:** streaming de eventos, detecção de fraude em tempo real e balanceamento de carga com tolerância a falhas.
+
+### Tecnologias
+
+| Área | Ferramentas |
+|---|---|
+| Front-end | Next.js · React · TypeScript · JavaScript · Tailwind CSS |
+| Back-end e dados | Python · NumPy · pandas · SQLite · Apache Kafka |
+| Infraestrutura | Git · GitHub · Vercel |
 
 ---
 
-### 🌐 Portfólio — sites no ar
+### Portfólio — sites no ar
 
 | Cliente | Segmento | Site |
 |---|---|---|
@@ -18,7 +34,7 @@ O código dos sites de clientes é privado.
 
 ---
 
-### 🎓 Faculdade — Unifap
+### Faculdade — Unifap
 
 **Inteligência Artificial**
 - [Regressão de empréstimos](https://github.com/Isaacolii/Teste-de-Conhecimento-1-Inteligencia-Artificial): previsão do valor de empréstimo, avaliada com MAE, RMSE e R².
@@ -43,6 +59,6 @@ O código dos sites de clientes é privado.
 
 ---
 
-### 🛠️ Projetos pessoais
+### Projetos pessoais
 
 - [Creche da Vovó](https://github.com/Isaacolii/Creche-da-Vovo): landing page de um projeto social, em Next.js, TypeScript e Tailwind.
