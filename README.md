@@ -1,24 +1,30 @@
 # Isaac Oliveira
 
-**Desenvolvedor web · Estudante de Sistemas de Informação na Universidade Federal do Amapá (Unifap)**
+**Desenvolvedor Full Stack · Sistemas de Informação — Universidade Federal do Amapá (Unifap)**
 
-Desenvolvo sites sob medida para empresas, do projeto visual à publicação, com atenção a desempenho, acessibilidade e SEO. Trabalho com Next.js, React e TypeScript, e entrego projetos que os clientes usam no dia a dia para vender e atender.
+Construo aplicações web completas, da interface ao banco de dados, para empresas que vendem e atendem pela internet. Meu trabalho mais recente é uma loja virtual com clube de assinatura, pagamento, frete e painel administrativo, em produção com domínio próprio.
 
-Na universidade, aplico Python em inteligência artificial, ciência de dados e sistemas distribuídos: de redes neurais e K-means implementados do zero a processamento de eventos em tempo real com Apache Kafka.
+Minha formação em Sistemas de Informação me deu base em engenharia de software, banco de dados, DevOps, segurança e sistemas distribuídos. Uso Python para inteligência artificial e análise de dados, com modelos implementados do zero para entender a matemática por trás deles.
 
-### Áreas de atuação
+Busco projetos e equipes em que eu possa unir produto, código bem feito e resultado para o negócio.
 
-- **Desenvolvimento web:** sites institucionais e de alto padrão, responsivos e otimizados para mecanismos de busca.
-- **Inteligência artificial e dados:** regressão, agrupamento e redes neurais com NumPy e pandas, com análise dos resultados.
-- **Sistemas distribuídos:** streaming de eventos, detecção de fraude em tempo real e balanceamento de carga com tolerância a falhas.
+---
 
-### Tecnologias
+### Competências
 
-| Área | Ferramentas |
+| Área | Tecnologias |
 |---|---|
-| Front-end | Next.js · React · TypeScript · JavaScript · Tailwind CSS |
-| Back-end e dados | Python · Prisma · PostgreSQL · Supabase · NumPy · pandas · SQLite · Apache Kafka |
-| Infraestrutura | Git · GitHub · Vercel |
+| Linguagens | TypeScript · JavaScript · Python · SQL · PHP · HTML · CSS |
+| Front-end | React · Next.js · Tailwind CSS · HTML5 Canvas |
+| Back-end e dados | Node.js · Prisma · PostgreSQL · Supabase · SQLite · Apache Kafka |
+| IA e ciência de dados | NumPy · pandas · Jupyter · regressão · K-means · redes neurais |
+| Ferramentas e entrega | Git · GitHub · Vercel · Electron |
+| Engenharia e fundamentos | Engenharia de software · Modelagem de banco de dados · DevOps · Segurança e auditoria de sistemas · Desenvolvimento mobile · Internet das Coisas · Desenvolvimento de games · Estatística |
+
+**Na prática:**
+- **Web full stack:** autenticação, checkout, integração com pagamento e frete, painel administrativo, SEO e acessibilidade.
+- **Dados e IA:** modelos de regressão, agrupamento e redes neurais escritos com NumPy, avaliados com métricas como MAE, RMSE e R².
+- **Sistemas distribuídos:** processamento de eventos em tempo real com Kafka e balanceamento de carga com checagem de saúde e failover.
 
 ---
 
@@ -50,17 +56,17 @@ O código dos sites de clientes é privado.
 
 ### Formação
 
-**Sistemas de Informação — Universidade Federal do Amapá (Unifap)** · desde o 2º semestre de 2024
+**Bacharelado em Sistemas de Informação — Universidade Federal do Amapá (Unifap)** · desde 2024
 
-| Área | Disciplinas concluídas |
+Principais disciplinas concluídas:
+
+| Área | Disciplinas |
 |---|---|
-| Desenvolvimento | Desenvolvimento Web Front-end · Desenvolvimento Web Back-end · Frameworks · Desenvolvimento para Dispositivos Móveis · Estrutura de Dados |
-| Dados | Modelagem de Banco de Dados e SQL · Operações em Banco de Dados · Estatística |
-| Infraestrutura e segurança | Sistemas Operacionais · Organização e Arquitetura de Computadores · Segurança e Auditoria de Sistemas |
-| Projetos integradores | Internet das Coisas (IoT) · Projeto e Desenvolvimento Web · Engenharia de Software · DevOps |
-| Gestão e inovação | Estúdio de Inovação · Metodologia Científica e Pesquisa · Sustentabilidade e Responsabilidade Socioambiental |
-
-**Em curso (2026.2):** Inteligência Artificial · Matemática Aplicada à Computação · Sistemas Distribuídos · Projeto Integrador: Desenvolvimento de Games · Empreendedorismo
+| Desenvolvimento de software | Desenvolvimento Web Front-end · Desenvolvimento Web Back-end · Frameworks · Desenvolvimento para Dispositivos Móveis · Estrutura de Dados |
+| Dados e inteligência artificial | Modelagem de Banco de Dados e SQL · Operações em Banco de Dados · Estatística · Inteligência Artificial · Matemática Aplicada à Computação |
+| Infraestrutura e segurança | Sistemas Distribuídos · Sistemas Operacionais · Organização e Arquitetura de Computadores · Segurança e Auditoria de Sistemas |
+| Projetos integradores | Projeto e Desenvolvimento Web · Engenharia de Software · DevOps · Internet das Coisas (IoT) · Desenvolvimento de Games |
+| Gestão e inovação | Empreendedorismo · Estúdio de Inovação · Metodologia Científica e Pesquisa |
 
 ---
 
