@@ -48,7 +48,23 @@ O código dos sites de clientes é privado.
 
 ---
 
-### Faculdade — Unifap
+### Formação
+
+**Sistemas de Informação — Universidade Federal do Amapá (Unifap)** · desde o 2º semestre de 2024
+
+| Área | Disciplinas concluídas |
+|---|---|
+| Desenvolvimento | Desenvolvimento Web Front-end · Desenvolvimento Web Back-end · Frameworks · Desenvolvimento para Dispositivos Móveis · Estrutura de Dados |
+| Dados | Modelagem de Banco de Dados e SQL · Operações em Banco de Dados · Estatística |
+| Infraestrutura e segurança | Sistemas Operacionais · Organização e Arquitetura de Computadores · Segurança e Auditoria de Sistemas |
+| Projetos integradores | Internet das Coisas (IoT) · Projeto e Desenvolvimento Web · Engenharia de Software · DevOps |
+| Gestão e inovação | Estúdio de Inovação · Metodologia Científica e Pesquisa · Sustentabilidade e Responsabilidade Socioambiental |
+
+**Em curso (2026.2):** Inteligência Artificial · Matemática Aplicada à Computação · Sistemas Distribuídos · Projeto Integrador: Desenvolvimento de Games · Empreendedorismo
+
+---
+
+### Trabalhos acadêmicos
 
 **Inteligência Artificial**
 - [Regressão de empréstimos](https://github.com/Isaacolii/Teste-de-Conhecimento-1-Inteligencia-Artificial): previsão do valor de empréstimo, avaliada com MAE, RMSE e R².
@@ -61,11 +77,11 @@ O código dos sites de clientes é privado.
 - [Jogo com Álgebra Linear](https://github.com/Isaacolii/TDE-03-Algebra-Linear-Jogo): pygame com coordenadas homogêneas, projeções e reflexão de Householder.
 - [Listas de exercícios](https://github.com/Isaacolii/Atividades-Matematica-Computacional): conjuntos, funções e revisão, com gabarito.
 
-**Sistemas distribuídos**
+**Sistemas Distribuídos**
 - [Detecção de fraude com Kafka](https://github.com/Isaacolii/TDE-03-Deteccao-de-Fraude-Kafka): transações em tempo real com regras de risco e SQLite.
 - [Balanceador de carga](https://github.com/Isaacolii/TDE-04-Balanceador-de-Carga): round robin, menos conexões, checagem de saúde e failover.
 
-**Projeto Integrador**
+**Projeto Integrador: Desenvolvimento de Games**
 - [Tetris em equipe](https://github.com/Isaacolii/PI-Tetris): HTML5 Canvas e JavaScript puro, sem dependências.
 
 **Lógica de programação**
